@@ -1,0 +1,15 @@
+# Dependencias y builds de Next.js
+frontend-ui/node_modules/
+frontend-ui/.next/
+frontend-ui/out/
+frontend-ui/.env*.local
+
+# Binarios de Go
+backend-agent/*.exe
+backend-agent/netpulse-agent
+backend-agent/bin/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
